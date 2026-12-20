@@ -1,0 +1,22 @@
+{
+  "test_baslangici": "2016-10-01",
+  "cv_katlari": [
+    {
+      "kat": 1,
+      "egitim": "2016-01-01 – 2016-04-01 (hariç)",
+      "dogrulama": "2016-04-01 – 2016-06-01 (hariç)"
+    },
+    {
+      "kat": 2,
+      "egitim": "2016-01-01 – 2016-06-01 (hariç)",
+      "dogrulama": "2016-06-01 – 2016-08-01 (hariç)"
+    },
+    {
+      "kat": 3,
+      "egitim": "2016-01-01 – 2016-08-01 (hariç)",
+      "dogrulama": "2016-08-01 – 2016-10-01 (hariç)"
+    }
+  ],
+  "tohum": 42,
+  "ayar_bütçesi_n_iter": 8
+}
