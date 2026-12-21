@@ -39,11 +39,12 @@ Notebook'lar `notebooks/` klasöründedir ve bu sırayla, baştan sona çalışt
 | # | Notebook | Ne yapar | Süre* |
 |---|---|---|---|
 | 1 | `01_veri_hazirlama.ipynb` | Temizlik (yalnızca eğitim dönemi), tabakalı %10 örneklem, hava durumu saat kayması düzeltmesi, öznitelik türetme | 1–2 dk |
-| 2 | `03_ortak_protokol.ipynb` | Bölme ve ÇD katları, ölçütler, tüm özniteliklerle 5 modelin referans sonuçları | 10–20 dk |
-| 3 | `04_ebrar_filtre.ipynb` | Filtre yöntemiyle seçim + 5 model | 15–30 dk |
-| 4 | `05_sevde_gomulu.ipynb` | Gömülü yöntemle seçim + 5 model | 15–30 dk |
-| 5 | `06_seyma_sarmalayici.ipynb` | Sarmalayıcı yöntemle seçim + 5 model | 15–30 dk |
-| 6 | `07_en_iyi_model_analizi.ipynb` | En iyi modelin öznitelik önemleri, gerçek test hata analizi ve grafikler | 5–15 dk |
+| 2 | `02_eda.ipynb` | Keşifsel veri analizi, grafikler ve veri sözlüğü | 1–5 dk |
+| 3 | `03_ortak_protokol.ipynb` | Bölme ve ÇD katları, ölçütler, tüm özniteliklerle 5 modelin referans sonuçları | 10–20 dk |
+| 4 | `04_ebrar_filtre.ipynb` | Filtre yöntemiyle seçim + 5 model | 15–30 dk |
+| 5 | `05_sevde_gomulu.ipynb` | Gömülü yöntemle seçim + 5 model | 15–30 dk |
+| 6 | `06_seyma_sarmalayici.ipynb` | Sarmalayıcı yöntemle seçim + 5 model | 15–30 dk |
+| 7 | `07_en_iyi_model_analizi.ipynb` | En iyi modelin öznitelik önemleri, gerçek test hata analizi ve grafikler | 5–15 dk |
 
 \* Süreler bilgisayarın çekirdek sayısına göre değişir. `04`–`06` birbirinden bağımsızdır, herhangi bir sırayla çalıştırılabilir.
 
@@ -52,7 +53,7 @@ Notebook'lar `notebooks/` klasöründedir ve bu sırayla, baştan sona çalışt
 ```
 data/raw/          Kaggle'dan indirilen ham veri (depoda yok)
 data/processed/    01'in ürettiği örneklem ve sütun rolleri (depoda yok, 01 ile yeniden üretilir)
-notebooks/         01, 03, 04, 05, 06
+notebooks/         01–07: veri hazırlama, EDA, ortak protokol, bireysel seçimler ve en iyi model analizi
 src/protokol.py    ortak protokol: veri yükleme, bölme, ÇD katları, ön işleme, modeller, ölçütler, değerlendirme
 src/secim.py       üç öznitelik seçici ve seçici ayar çalışması
 reports/           temizlik özeti, saat kaymaları, ÇD katları, tüm sonuç tabloları (CSV)
