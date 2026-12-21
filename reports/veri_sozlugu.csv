@@ -1,0 +1,26 @@
+﻿değişken,açıklama,tür,birim / kategoriler,eksik_%,rol
+building_id,Bina kimlik numarası,kimlik,tam sayı,0.0,kimlik / dışarıda (model girdisi değil)
+timestamp,Okumanın yerel saati,tarih-saat,"saatlik, 2016",0.0,kimlik / dışarıda (model girdisi değil)
+meter_reading,Saatlik enerji tüketimi,sayısal (sürekli),kWh,0.0,hedef
+site_id,Binanın bulunduğu saha (konum),kategorik (nominal),16 saha: 0–15,0.0,öznitelik
+meter,Sayaç türü,kategorik (nominal),0 elektrik · 1 soğutulmuş su · 2 buhar · 3 sıcak su,0.0,öznitelik
+primary_use,Binanın ana kullanım amacı,kategorik (nominal),"16 kategori (ör. Education, Office)",0.0,öznitelik
+log_square_feet,"Bina alanının logaritması, log(1 + ft²)",sayısal (sürekli),log ft²,0.0,öznitelik
+year_built,Binanın yapım yılı,sayısal (sayım),yıl,61.1,öznitelik
+floor_count,Kat sayısı,sayısal (sayım),kat,83.1,öznitelik
+air_temperature,Hava sıcaklığı,sayısal (sürekli),°C,0.0,öznitelik
+dew_temperature,Çiy noktası sıcaklığı,sayısal (sürekli),°C,0.0,öznitelik
+relative_humidity,"Bağıl nem (sıcaklık ve çiy noktasından, Magnus formülü)",sayısal (sürekli),%,0.0,öznitelik
+cloud_coverage,Bulutluluk,sayısal (sıralı),"okta, 0–9",3.6,öznitelik
+precip_depth_1_hr,Son bir saatteki yağış,sayısal (sürekli),mm,12.4,öznitelik
+sea_level_pressure,Deniz seviyesi basıncı,sayısal (sürekli),mbar / hPa,4.4,öznitelik
+wind_speed,Rüzgâr hızı,sayısal (sürekli),m/s,0.0,öznitelik
+wind_dir_sin,Rüzgâr yönünün sinüsü,sayısal (sürekli),−1 … 1,0.0,öznitelik
+wind_dir_cos,Rüzgâr yönünün kosinüsü,sayısal (sürekli),−1 … 1,0.0,öznitelik
+hour,Günün saati,sayısal (döngüsel),0–23,0.0,öznitelik
+dayofweek,Haftanın günü,sayısal (döngüsel),0 Pzt … 6 Paz,0.0,öznitelik
+month,Ay,sayısal (döngüsel),1–12,0.0,öznitelik
+season,Mevsim,kategorik (sıralı),0 kış · 1 ilkbahar · 2 yaz · 3 sonbahar,0.0,öznitelik
+is_weekend,Hafta sonu mu?,ikili,0 / 1,0.0,öznitelik
+year_built_missing,Yapım yılı eksik mi?,ikili,0 / 1,0.0,öznitelik
+floor_count_missing,Kat sayısı eksik mi?,ikili,0 / 1,0.0,öznitelik
