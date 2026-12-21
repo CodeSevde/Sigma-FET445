@@ -35,6 +35,8 @@ Bağımsız test dönemindeki en düşük RMSLE, 30 öznitelik kullanan Filtre +
 
 Filtre yönteminin test döneminde başarılı olması, karşılıklı bilginin hedefle güçlü tekil ilişkisi bulunan değişkenleri koruduğunu düşündürmektedir. Bununla birlikte CV RMSLE değeri 0,9779 ile RFE ve tüm-öznitelikler yaklaşımlarından biraz daha yüksektir. Bu nedenle test üstünlüğü sınırlıdır ve farklı bir zaman döneminde aynı sıralamanın kesin olarak korunacağı ileri sürülmemelidir.
 
+En iyi model yeniden eğitilerek yapılan ayrıntılı analizde test RMSLE 1,1956, MAE 190,88, RMSE 3617,79 ve log-ölçekte R² 0,6722 bulunmuştur. Küçük farklar, modelin yeniden çalıştırılması ve sayısal yuvarlamadan kaynaklanmaktadır. Random Forest önemlerine göre en belirleyici öznitelik açık ara `log_square_feet` (%49,76) olmuş; bunu `air_temperature` (%8,21), `year_built` (%5,63), `dew_temperature` (%3,13) ve `floor_count` (%3,10) izlemiştir. Bu sıralama, enerji tüketiminin öncelikle bina ölçeğiyle; ardından hava, bina yaşı ve fiziksel yapı değişkenleriyle ilişkili olduğunu göstermektedir. Ayrıntılı önem tablosu `reports/en_iyi_model_oznitelik_onemleri.csv`, grafik ise `reports/figures/en_iyi_model_oznitelik_onemleri.png` dosyasındadır.
+
 ## 5. Modeller arası genel değerlendirme
 
 - Kukla model bütün öznitelik kümelerinde aynı sonucu vererek alt sınırı oluşturmuştur. Negatif test R² değeri, yalnızca ortalamayı tahmin etmenin yetersiz olduğunu göstermektedir.
@@ -49,7 +51,9 @@ Topluluk modellerinde eğitim hataları test hatalarından belirgin biçimde dü
 
 ## 7. Tipik hata kaynakları
 
-Model hatalarının aşağıdaki gözlem türlerinde artması beklenmektedir:
+Gerçek test tahminleri sayaç türüne göre incelendiğinde en yüksek RMSLE buhar sayacında (meter=3; 1,8922), ardından sıcak su (meter=1; 1,6613) ve soğutulmuş su (meter=2; 1,5478) kayıtlarında görülmüştür. Elektrik sayacı (meter=0) 0,7157 RMSLE ile daha düşük hata vermiştir. Buna karşılık mutlak hata bakımından soğutulmuş su kayıtlarının MAE değeri 646,89 ile en yüksektir. Bu sonuç, farklı sayaç türlerinin ölçek ve dağılımlarının hata ölçütlerini farklı biçimde etkilediğini göstermektedir. Sayaç ve kullanım amacı kırılımları sırasıyla `reports/hata_sayac_turune_gore.csv` ve `reports/hata_kullanim_amacina_gore.csv` dosyalarında verilmiştir.
+
+Model hataları özellikle aşağıdaki gözlem türlerinde artmıştır veya artma riski taşımaktadır:
 
 1. Çok yüksek ve ani tüketim sıçramaları bulunan sayaçlar,
 2. Eksik hava ölçümlerinin enterpolasyonla doldurulduğu saatler,
@@ -74,7 +78,7 @@ RMSLE yüksek tüketim uçlarının etkisini azaltmaktadır; bu nedenle mutlak e
 
 ## 10. Sonuç
 
-Bu çalışmada bina özellikleri, sayaç türü, zaman ve hava koşulları kullanılarak saatlik enerji tüketiminin tahmin edilebildiği gösterilmiştir. Bütün öğrenen modeller kukla modele göre belirgin iyileşme sağlamış, doğrusal olmayan topluluk modelleri en başarılı sonuçları üretmiştir. Bağımsız test dönemindeki en iyi gözlenen sonuç Filtre + Random Forest kombinasyonunda elde edilmiştir: RMSLE 1,1958, MAE 190,51, RMSE 3616,15 ve R² 0,6721'dir.
+Bu çalışmada bina özellikleri, sayaç türü, zaman ve hava koşulları kullanılarak saatlik enerji tüketiminin tahmin edilebildiği gösterilmiştir. Bütün öğrenen modeller kukla modele göre belirgin iyileşme sağlamış, doğrusal olmayan topluluk modelleri en başarılı sonuçları üretmiştir. Bağımsız test dönemindeki en iyi gözlenen sonuç Filtre + Random Forest kombinasyonunda elde edilmiştir. Son ayrıntılı çalıştırmada RMSLE 1,1956, MAE 190,88, RMSE 3617,79 ve log-ölçekte R² 0,6722 bulunmuştur.
 
 Şeyma Nur Aydın'ın uyguladığı RFE yöntemi, öznitelik sayısını 55'ten 25'e indirerek %54,5 sadeleşme sağlamış; Random Forest test RMSLE değerini pratik olarak korurken eğitim süresini yaklaşık %53,5 azaltmıştır. RFE + LightGBM ayrıca bütün deneyler arasındaki en düşük CV RMSLE değerini (0,9292 ± 0,0653) üretmiştir. Bu nedenle RFE, yorumlanabilirlik, hesaplama maliyeti ve doğrulama performansı birlikte değerlendirildiğinde etkili bir öznitelik seçme yaklaşımıdır.
 
