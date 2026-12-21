@@ -43,6 +43,7 @@ Notebook'lar `notebooks/` klasöründedir ve bu sırayla, baştan sona çalışt
 | 3 | `04_ebrar_filtre.ipynb` | Filtre yöntemiyle seçim + 5 model | 15–30 dk |
 | 4 | `05_sevde_gomulu.ipynb` | Gömülü yöntemle seçim + 5 model | 15–30 dk |
 | 5 | `06_seyma_sarmalayici.ipynb` | Sarmalayıcı yöntemle seçim + 5 model | 15–30 dk |
+| 6 | `07_en_iyi_model_analizi.ipynb` | En iyi modelin öznitelik önemleri, gerçek test hata analizi ve grafikler | 5–15 dk |
 
 \* Süreler bilgisayarın çekirdek sayısına göre değişir. `04`–`06` birbirinden bağımsızdır, herhangi bir sırayla çalıştırılabilir.
 
