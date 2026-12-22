@@ -8,9 +8,9 @@ Tüm üyeler aynı veri temeli, aynı bölme, aynı çapraz doğrulama katları,
 
 | Üye | Öznitelik seçim yöntemi | Notebook |
 |---|---|---|
-| Ebrar Çapar | Filtre — karşılıklı bilgi (mutual information) | `04_ebrar_filtre.ipynb` |
-| Sevde Nur Yıldız | Gömülü — L1 cezalı doğrusal model (Lasso) | `05_sevde_gomulu.ipynb` |
-| Şeyma Nur Aydın | Sarmalayıcı — LightGBM ile özyinelemeli öznitelik eleme (RFE) | `06_seyma_sarmalayici.ipynb` |
+| Ebrar Çapar | Filtre — karşılıklı bilgi (mutual information) | `EbrarCapar_23040301113_Sigma_FET445_4.ipynb` |
+| Sevde Nur Yıldız | Gömülü — L1 cezalı doğrusal model (Lasso) | `SevdeNurYildiz_23040301100_Sigma_FET445_5.ipynb` |
+| Şeyma Nur Aydın | Sarmalayıcı — LightGBM ile özyinelemeli öznitelik eleme (RFE) | `SeymaNurAydin_23040301070_Sigma_FET445_6.ipynb` |
 
 ## Kurulum
 
@@ -34,17 +34,19 @@ data/raw/weather_train.csv
 
 ## Çalıştırma sırası
 
+Notebook adları yönergedeki kurala uyar: `<ÖğrenciAdı>_<ÖğrenciNo>_Sigma_FET445_<sıra>.ipynb`; ad, notebook'u yazan üyeninkidir, sondaki numara çalıştırma sırasıdır.
+
 Notebook'lar `notebooks/` klasöründedir ve bu sırayla, baştan sona çalıştırılmalıdır:
 
 | # | Notebook | Ne yapar | Süre* |
 |---|---|---|---|
-| 1 | `01_veri_hazirlama.ipynb` | Temizlik (yalnızca eğitim dönemi), tabakalı %10 örneklem, hava durumu saat kayması düzeltmesi, öznitelik türetme | 1–2 dk |
-| 2 | `02_eda.ipynb` | Keşifsel veri analizi, grafikler ve veri sözlüğü | 1–5 dk |
-| 3 | `03_ortak_protokol.ipynb` | Bölme ve ÇD katları, ölçütler, tüm özniteliklerle 5 modelin referans sonuçları | 10–20 dk |
-| 4 | `04_ebrar_filtre.ipynb` | Filtre yöntemiyle seçim + 5 model | 15–30 dk |
-| 5 | `05_sevde_gomulu.ipynb` | Gömülü yöntemle seçim + 5 model | 15–30 dk |
-| 6 | `06_seyma_sarmalayici.ipynb` | Sarmalayıcı yöntemle seçim + 5 model | 15–30 dk |
-| 7 | `07_en_iyi_model_analizi.ipynb` | En iyi modelin öznitelik önemleri, gerçek test hata analizi ve grafikler | 5–15 dk |
+| 1 | `EbrarCapar_23040301113_Sigma_FET445_1.ipynb` | Temizlik (yalnızca eğitim dönemi), tabakalı %10 örneklem, hava durumu saat kayması düzeltmesi, öznitelik türetme | 1–2 dk |
+| 2 | `SevdeNurYildiz_23040301100_Sigma_FET445_2.ipynb` | Keşifsel veri analizi, grafikler ve veri sözlüğü | 1–5 dk |
+| 3 | `SeymaNurAydin_23040301070_Sigma_FET445_3.ipynb` | Bölme ve ÇD katları, ölçütler, tüm özniteliklerle 5 modelin referans sonuçları | 10–20 dk |
+| 4 | `EbrarCapar_23040301113_Sigma_FET445_4.ipynb` | Filtre yöntemiyle seçim + 5 model | 15–30 dk |
+| 5 | `SevdeNurYildiz_23040301100_Sigma_FET445_5.ipynb` | Gömülü yöntemle seçim + 5 model | 15–30 dk |
+| 6 | `SeymaNurAydin_23040301070_Sigma_FET445_6.ipynb` | Sarmalayıcı yöntemle seçim + 5 model | 15–30 dk |
+| 7 | `SeymaNurAydin_23040301070_Sigma_FET445_7.ipynb` | En iyi modelin öznitelik önemleri, gerçek test hata analizi ve grafikler | 5–15 dk |
 
 \* Süreler bilgisayarın çekirdek sayısına göre değişir. `04`–`06` birbirinden bağımsızdır, herhangi bir sırayla çalıştırılabilir.
 
