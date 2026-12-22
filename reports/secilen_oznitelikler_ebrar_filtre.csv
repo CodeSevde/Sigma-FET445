@@ -7,21 +7,14 @@ dew_temperature
 relative_humidity
 cloud_coverage
 sea_level_pressure
-wind_speed
-wind_dir_sin
-wind_dir_cos
 hour
-site_id_0
 site_id_1
 site_id_2
 site_id_3
-site_id_4
 site_id_5
 site_id_7
 site_id_8
 site_id_9
-site_id_11
-site_id_12
 site_id_13
 site_id_14
 meter_0
@@ -33,9 +26,6 @@ primary_use_Entertainment/public assembly
 primary_use_Healthcare
 primary_use_Lodging/residential
 primary_use_Other
-primary_use_Parking
 primary_use_Public services
-primary_use_Religious worship
-primary_use_Warehouse/storage
 year_built_missing
 floor_count_missing
