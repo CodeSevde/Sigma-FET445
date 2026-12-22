@@ -24,8 +24,8 @@ summary.getRange("A2").values = [["Hazırlayan: Şeyma Nur Aydın (23040301070) 
 summary.getRange("A2:H2").format = { font: { name: "Arial", size: 10, italic: true, color: "#404040" } };
 summary.getRange("A4:H8").values = [
   ["Öznitelik yöntemi", "En başarılı model", "Özellik", "CV RMSLE ort.", "CV RMSLE ss", "Test RMSLE", "Test MAE", "Test R²"],
-  ["Tüm öznitelikler", "Random Forest", 55, 0.9664, 0.0938, 1.2022, 209.01, 0.6686],
-  ["Filtre (MI)", "Random Forest", 30, 0.9779, 0.0972, 1.1958, 190.51, 0.6721],
+  ["Tüm öznitelikler", "Random Forest", 55, 0.9671, 0.0916, 1.2028, 208.75, 0.6682],
+  ["Filtre (MI)", "Random Forest", 40, 0.9829, 0.0942, 1.1996, 192.62, 0.6700],
   ["Gömülü (Lasso)", "Random Forest", 39, 0.9687, 0.0927, 1.2251, 222.97, 0.6558],
   ["Sarmalayıcı (RFE)", "Random Forest", 25, 0.9521, 0.0919, 1.2012, 210.55, 0.6691],
 ];
@@ -48,11 +48,11 @@ summary.getRange("A10:H10").merge();
 summary.getRange("A10").values = [["Temel bulgular"]];
 summary.getRange("A10:H10").format = { fill: "#D9D9D9", font: { name: "Arial", size: 11, bold: true, color: "#000000" } };
 summary.getRange("A11:H15").values = [
-  ["Test döneminde en düşük RMSLE", "Filtre (MI) + Random Forest: 1,1958", "", "", "", "", "", ""],
+  ["Test döneminde en düşük RMSLE", "Filtre (MI) + Random Forest: 1,1996", "", "", "", "", "", ""],
   ["Çapraz doğrulamada en düşük RMSLE", "RFE + LightGBM: 0,9292 ± 0,0653", "", "", "", "", "", ""],
   ["RFE ile sadeleşme", "55 özellikten 25 özelliğe (%54,5 azalma)", "", "", "", "", "", ""],
-  ["RFE + Random Forest süre etkisi", "35,47 sn'den 16,51 sn'ye (%53,5 azalma)", "", "", "", "", "", ""],
-  ["Kukla modele göre test iyileşmesi", "Filtre + Random Forest ile yaklaşık %43,4", "", "", "", "", "", ""],
+  ["RFE + Random Forest süre etkisi", "14,84 sn'den 16,51 sn'ye (%11,3 artış)", "", "", "", "", "", ""],
+  ["Kukla modele göre test iyileşmesi", "Filtre + Random Forest ile yaklaşık %43,2", "", "", "", "", "", ""],
 ];
 for (let r = 11; r <= 15; r++) summary.getRange(`B${r}:H${r}`).merge();
 summary.getRange("A11:A15").format.font = { name: "Arial", size: 10, bold: true };
