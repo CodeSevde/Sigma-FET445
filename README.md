@@ -12,6 +12,17 @@ Tüm üyeler aynı veri temeli, aynı bölme, aynı çapraz doğrulama katları,
 | Sevde Nur Yıldız | Gömülü — L1 cezalı doğrusal model (Lasso) | `SevdeNurYildiz_23040301100_Sigma_FET445_5.ipynb` |
 | Şeyma Nur Aydın | Sarmalayıcı — LightGBM ile özyinelemeli öznitelik eleme (RFE) | `SeymaNurAydin_23040301070_Sigma_FET445_6.ipynb` |
 
+## Teslimler
+
+| Teslim | Dosya / bağlantı |
+|---|---|
+| Proje raporu (PDF) | `Sigma_FET445_ProjectReport.pdf` (üyelerin kendi adlarıyla kopyaları: `<ÖğrenciAdı>_<ÖğrenciNo>_Sigma_FET445_ProjectReport.pdf`) |
+| PowerPoint sunumu | `EbrarCapar_23040301113_Sigma_FET445_Presentation.pptx` |
+| Sunum videosu (MP4) | `EbrarCapar_23040301113_Sigma_FET445_Presentation.mp4` |
+| Sunum videosu (YouTube) | https://youtu.be/1m44vkpTqDM |
+| Kullanılan veri seti | `data/` (ayrıntılar: `data/VERI_HAKKINDA.md`) |
+| Kodlar | `notebooks/` (7 notebook), `src/` (ortak modüller), `scripts/` |
+
 ## Kurulum
 
 Python 3.11 veya üstü gerekir.
@@ -24,7 +35,11 @@ python -m venv .venv
 
 ## Veri
 
-Veri, boyutu (≈ 2,6 GB) nedeniyle depoda **yoktur**. Kaggle'da yarışma kurallarını kabul edip **Data → Download All** ile indirin ve şu üç dosyayı `data/raw/` klasörüne koyun:
+Kaynak: [ASHRAE – Great Energy Predictor III (Kaggle)](https://www.kaggle.com/competitions/ashrae-energy-prediction/data).
+
+Depoda modellerin kullandığı veri vardır: `data/processed/ashrae_ornek.parquet` (temizlenmiş, bina × sayaç türüne göre tabakalı %10 örneklem, 1.889.356 satır) ve küçük ham tablolar (`data/raw/building_metadata.csv`, `data/raw/weather_train.csv`). 2–7 numaralı notebook'lar doğrudan bu örneklemle çalışır.
+
+`train.csv` (≈ 680 MB) GitHub'ın 100 MB'lık dosya sınırını aştığı için depoda yoktur. 1 numaralı notebook'u baştan çalıştırmak için Kaggle'da yarışma kurallarını kabul edip **Data → Download All** ile indirin ve dosyaları `data/raw/` klasörüne koyun:
 
 ```
 data/raw/train.csv
@@ -53,8 +68,8 @@ Notebook'lar `notebooks/` klasöründedir ve bu sırayla, baştan sona çalışt
 ## Klasör yapısı
 
 ```
-data/raw/          Kaggle'dan indirilen ham veri (depoda yok)
-data/processed/    01'in ürettiği örneklem ve sütun rolleri (depoda yok, 01 ile yeniden üretilir)
+data/raw/          Kaggle'dan indirilen ham veri (train.csv boyutu nedeniyle depoda yok)
+data/processed/    01'in ürettiği örneklem ve sütun rolleri (depoda var; 01 ile yeniden üretilebilir)
 notebooks/         01–07: veri hazırlama, EDA, ortak protokol, bireysel seçimler ve en iyi model analizi
 src/protokol.py    ortak protokol: veri yükleme, bölme, ÇD katları, ön işleme, modeller, ölçütler, değerlendirme
 src/secim.py       üç öznitelik seçici ve seçici ayar çalışması
