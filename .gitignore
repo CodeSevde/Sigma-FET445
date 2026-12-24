@@ -1,4 +1,4 @@
-data/
+data/raw/train.csv
 .venv/
 .cache/
 __pycache__/
