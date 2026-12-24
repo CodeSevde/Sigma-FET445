@@ -1,0 +1,37 @@
+{
+  "hedef": "meter_reading",
+  "disarida": [
+    "building_id",
+    "timestamp"
+  ],
+  "kategorik": [
+    "site_id",
+    "meter",
+    "primary_use"
+  ],
+  "sayisal": [
+    "log_square_feet",
+    "year_built",
+    "floor_count",
+    "air_temperature",
+    "dew_temperature",
+    "relative_humidity",
+    "cloud_coverage",
+    "precip_depth_1_hr",
+    "sea_level_pressure",
+    "wind_speed",
+    "wind_dir_sin",
+    "wind_dir_cos",
+    "hour",
+    "dayofweek",
+    "month",
+    "season"
+  ],
+  "ikili": [
+    "is_weekend",
+    "year_built_missing",
+    "floor_count_missing"
+  ],
+  "test_baslangici": "2016-10-01",
+  "tohum": 42
+}
